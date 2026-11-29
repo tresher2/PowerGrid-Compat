@@ -1,7 +1,7 @@
 package com.tresher.powergridcompat;
-/*
-import com.tresher.oresorces.block.ModBlocks;
-import com.tresher.oresorces.item.ModItems;
+
+import com.tresher.powergridcompat.block.ModBlocks;
+import com.tresher.powergridcompat.item.ModItems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -14,30 +14,22 @@ import java.util.function.Supplier;
 
 public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB=
-            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, OreSources.MOD_ID);
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, powergrid_compat.MOD_ID);
 
-    public static final Supplier<CreativeModeTab> ORESOURCES_MOD_TAB = CREATIVE_MODE_TAB.register("oresources_mod_tab",
+    public static final Supplier<CreativeModeTab> POWERGRID_COMPAT_MOD_TAB = CREATIVE_MODE_TAB.register("powergrid_compat_mod_tab",
             () -> CreativeModeTab.builder()
                     //.withTabsBefore(ResourceLocation.fromNamespaceAndPath(OreSources.MOD_ID,"предыдущее имени окно,но тут его нет"))
-                    .icon(()->new ItemStack(ModBlocks.COPPER_SOURCE_BLOCK.get()))//я верю
-                    .title(Component.translatable("creativetab.oresources.oresources_mod"))
+                    .icon(()->new ItemStack(ModItems.DESTABILIZED_REDSTONE_BUCKET.get()))
+                    .title(Component.translatable("creativetab.powergrid_compat.powergrid_compat_mod"))
                     .displayItems((itemDisplayParametrs, output)->{
+                        output.accept(ModItems.DESTABILIZED_REDSTONE_BUCKET);
+                        output.accept(ModItems.DESTABILIZED_REDSTONE);
+                        output.accept(ModItems.MICROCONTROLLER);
 
-                        output.accept(ModBlocks.COPPER_SOURCE_BLOCK);
-                        output.accept(ModBlocks.IRON_SOURCE_BLOCK);
-                        output.accept(ModBlocks.GOLD_SOURCE_BLOCK);
-                        output.accept(ModBlocks.REDSTONE_SOURCE_BLOCK);
-                        output.accept(ModBlocks.COAL_SOURCE_BLOCK);
-                        output.accept(ModBlocks.EMERALD_SOURCE_BLOCK);
-                        output.accept(ModBlocks.DIAMOND_SOURCE_BLOCK);
-                        output.accept(ModBlocks.LAPIS_SOURCE_BLOCK);
-                        output.accept(ModBlocks.ANCIENT_DEBRIS_SOURCE_BLOCK);
-                        output.accept(ModBlocks.NETHER_QUARTZ_SOURCE_BLOCK);
-                        output.accept(ModBlocks.NETHER_GOLD_SOURCE_BLOCK);
 
-                        if (ModList.get().isLoaded("create"))
+                        /*if (ModList.get().isLoaded("create"))
                             output.accept(ModBlocks.ZINC_SOURCE_BLOCK.get());
-                        output.accept(ModItems.STAGEEDITOR);
+                        output.accept(ModItems.STAGEEDITOR);*/
                     })
                     .build());
 
@@ -45,4 +37,3 @@ public class ModCreativeModeTabs {
         CREATIVE_MODE_TAB.register(eventBus);
     }
 }
-*/

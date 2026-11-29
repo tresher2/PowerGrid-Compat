@@ -4,5 +4,6 @@
   "block.powergrid_compat.destabilized_redstone_block": "Нестабильный редстоун",
   "fluid_type.powergrid_compat.destabilized_redstone_fluid": "Нестабильный редстоун",
   "item.powergrid_compat.microcontroller": "Микроконтроллер",
-  "item.powergrid_compat.incomplete_microcontroller": "Незавершённый микроконтроллер"
+  "item.powergrid_compat.incomplete_microcontroller": "Незавершённый микроконтроллер",
+  "creativetab.powergrid_compat.powergrid_compat_mod": "PowerGrid: Интеграции"
 }

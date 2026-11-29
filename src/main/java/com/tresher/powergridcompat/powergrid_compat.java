@@ -37,11 +37,8 @@ public class powergrid_compat {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
         NeoForge.EVENT_BUS.register(this);
-        
-        //BLOCKS.register(modEventBus);
-        //ITEMS.register(modEventBus);
-        //CREATIVE_MODE_TABS.register(modEventBus);
-        // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
+
+        ModCreativeModeTabs.register(modEventBus);
 
         ModBlocks.register(modEventBus);
 
