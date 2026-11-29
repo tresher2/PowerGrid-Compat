@@ -55,10 +55,11 @@ public class BaseFluidType extends FluidType {
                 return stillTexture;
             }
             public ResourceLocation getRenderOverlayTexture(Minecraft mc) {
-                return ResourceLocation.fromNamespaceAndPath(
+                /*return ResourceLocation.fromNamespaceAndPath(
                         overlayTexture.getNamespace(),
                         "textures/" + overlayTexture.getPath() + ".png"
-                );
+                );*/
+                return null;
             }
             @Override
             public ResourceLocation getFlowingTexture(){
@@ -80,8 +81,9 @@ public class BaseFluidType extends FluidType {
 
             @Override
             public void modifyFogRender(Camera camera, FogRenderer.FogMode mode, float renderDistance, float partialTick, float nearDistance, float farDistance, FogShape shape) {
-                RenderSystem.setShaderFogStart(1f);
-                RenderSystem.setShaderFogEnd(6f);
+                //RenderSystem.setShaderFogShape(FogShape.SPHERE);
+                RenderSystem.setShaderFogStart(-8f);
+                RenderSystem.setShaderFogEnd(3f);
             }
         });
     }
