@@ -32,6 +32,9 @@ public class ModItems {
             () -> new Item(new Item.Properties()
                     .food(new FoodProperties(-1,0.5F,true,0.7f, Optional.empty(), List.of()))
             ));
+    public static final DeferredItem<Item> INCOMPLETE_MICROCONTROLLER = ITEMS.register("incomplete_microcontroller",
+            () -> new Item(new Item.Properties()
+            ));
 
     //дублировать строчку выше, что бы создать ещё предмет, тут можно использовать _,
     // надо ещё прописать в меню,

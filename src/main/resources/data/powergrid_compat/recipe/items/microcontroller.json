@@ -1,0 +1,105 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "powergrid:integrated_circuit"
+  },
+  "results": [
+    {
+      "count": 4,
+      "chance": 130,
+      "id": "powergrid_compat:microcontroller"
+    },
+    {
+      "chance": 5,
+      "id": "create:rose_quartz"
+    },
+    {
+      "count": 2,
+      "chance": 7,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "count": 3,
+      "chance": 7,
+      "id": "create:copper_nugget"
+    },
+    {
+      "count": 1,
+      "chance": 8,
+      "id": "powergrid:golden_wire"
+    },
+    {
+      "count": 2,
+      "chance": 3,
+      "id": "minecraft:gold_nugget"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "powergrid_compat:incomplete_microcontroller"
+        },
+        {
+          "item": "create:factory_gauge"
+        }
+      ],
+      "results": [
+        {
+          "id": "powergrid_compat:incomplete_microcontroller"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "powergrid_compat:incomplete_microcontroller"
+        },
+        {
+          "item": "powergrid:bjt_pnp"
+        }
+      ],
+      "results": [
+        {
+          "id": "powergrid_compat:incomplete_microcontroller"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "powergrid_compat:incomplete_microcontroller"
+        },
+        {
+          "item": "powergrid:wire_cutter"
+        }
+      ],
+      "results": [
+        {
+          "id": "powergrid_compat:incomplete_microcontroller"
+        }
+      ],
+      "keep_held_item": true
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "powergrid_compat:incomplete_microcontroller"
+        }
+      ],
+      "results": [
+        {
+          "id": "powergrid_compat:incomplete_microcontroller"
+        }
+      ]
+    }
+
+  ],
+  "transitional_item": {
+    "id": "powergrid_compat:incomplete_microcontroller"
+  }
+}

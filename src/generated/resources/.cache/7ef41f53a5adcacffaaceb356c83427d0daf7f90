@@ -1,4 +1,5 @@
-// 1.21.1	2026-11-23T20:23:35.2479914	Item Models: powergrid_compat
+// 1.21.1	2026-11-29T12:20:36.660376	Item Models: powergrid_compat
 39074a2679f991fb0897f03022649f32f18f0763 assets/powergrid_compat/models/item/destabilized_redstone.json
 ad6bebb14d245a781b1137cc7912e12632c7cb4d assets/powergrid_compat/models/item/destabilized_redstone_bucket.json
+3a2d42eb6330947c4761924caf79a92242242488 assets/powergrid_compat/models/item/incomplete_microcontroller.json
 de6fe6613e7e6096f2cad4b264187731f7e715b1 assets/powergrid_compat/models/item/microcontroller.json

@@ -6,6 +6,12 @@
   "results": [
     {
       "count": 6,
+      "chance": 90,
+      "id": "computercraft:cable"
+    },
+    {
+      "count": 2,
+      "chance": 10,
       "id": "computercraft:cable"
     }
   ],

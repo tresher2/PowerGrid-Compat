@@ -17,5 +17,6 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.DESTABILIZED_REDSTONE.get());
         basicItem(ModItems.MICROCONTROLLER.get());
         basicItem(ModItems.DESTABILIZED_REDSTONE_BUCKET.get());
+        basicItem(ModItems.INCOMPLETE_MICROCONTROLLER.get());
     }
 }
