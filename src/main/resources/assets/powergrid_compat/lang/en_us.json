@@ -3,5 +3,6 @@
   "item.powergrid_compat.destabilized_redstone_bucket": "Destabilized Redstone Bucket",
   "block.powergrid_compat.destabilized_redstone_block": "Destabilized Redstone",
   "fluid_type.powergrid_compat.destabilized_redstone_fluid": "Destabilized Redstone",
-  "item.powergrid_compat.microcontroller": "Microcontroller"
+  "item.powergrid_compat.microcontroller": "Microcontroller",
+  "item.powergrid_compat.incomplete_microcontroller": "Incomplete Microcontroller"
 }
