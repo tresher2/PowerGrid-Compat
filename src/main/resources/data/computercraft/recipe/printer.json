@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern":
+  [
+    "EAE",
+    "BCD",
+    "ERE"
+  ],
+  "key":
+  {
+    "A": {"item": "powergrid_compat:microcontroller"},
+    "B": {"item": "create:stock_link"},
+    "C": {"item": "create:spout"},
+    "D": {"item": "minecraft:ink_sac"},
+    "E": {"item": "create:andesite_alloy"},
+    "R": {"item": "create:belt_connector"}
+  },
+  "result": {"count": 1, "id": "computercraft:printer"}
+}
